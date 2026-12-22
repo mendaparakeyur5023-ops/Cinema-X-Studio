@@ -1,5 +1,8 @@
 # Cinema-X-Studio
 A modern movie discovery web application built with React, Vite, and Bootstrap, powered by the TMDB API.
+## Login Email & Password for this website
+- Enter Email - abc@gmail.com
+Enter Pass - 12345
 ## Live-website
 - https://mendaparakeyur5023-ops.github.io/Cinema-X-Studio/
 ## Features
@@ -14,6 +17,4 @@ A modern movie discovery web application built with React, Vite, and Bootstrap, 
 - Vite
 - Bootstrap 5 & Bootstrap Icons
 - Axios + TMDB API
-## Login Email & Password for this website
-- Enter Email - abc@gmail.com
-Enter Pass - 12345
+
