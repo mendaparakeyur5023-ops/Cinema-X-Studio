@@ -13,6 +13,6 @@ A modern movie discovery web application built with React, Vite, and Bootstrap, 
 - Vite
 - Bootstrap 5 & Bootstrap Icons
 - Axios + TMDB API
-## 
-Enter Email - abc@gmail.com
+## Login Email & Password for this website
+- Enter Email - abc@gmail.com
 Enter Pass - 12345
