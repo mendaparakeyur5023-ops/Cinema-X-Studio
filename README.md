@@ -1,6 +1,7 @@
 # Cinema-X-Studio
 A modern movie discovery web application built with React, Vite, and Bootstrap, powered by the TMDB API.
-
+## Live-website
+- https://mendaparakeyur5023-ops.github.io/Cinema-X-Studio/
 ## Features
 - Browse trending, upcoming, top-rated, action, and Indian movies
 - Search movies and actors with pagination
