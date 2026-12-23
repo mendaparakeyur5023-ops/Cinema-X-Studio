@@ -4,7 +4,7 @@ A modern movie discovery web application built with React, Vite, and Bootstrap, 
 
 ## Login Email & Password for this website
 - Enter Email - abc@gmail.com
-Enter Pass - 12345
+-Enter Pass - 12345
 ## Live-website
 - https://mendaparakeyur5023-ops.github.io/Cinema-X-Studio/
   
